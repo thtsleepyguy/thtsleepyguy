@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-labelledby="title">
+  <title id="title">Wajdan Ali — Creative Developer</title>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#223047" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <path d="M0 14h14V0h852v14h14v232h-14v14H14v-14H0z" fill="#101725"/>
+  <path d="M8 18h10V8h844v10h10v224h-10v10H18v-10H8z" fill="none" stroke="#354563" stroke-width="2"/>
+  <rect x="24" y="24" width="832" height="212" fill="url(#grid)"/>
+  <path d="M24 58h832" stroke="#354563" stroke-width="2"/>
+  <path d="M38 36h7v7h-7z" fill="#ff606f"/>
+  <path d="M51 36h7v7h-7z" fill="#ffcb77"/>
+  <path d="M64 36h7v7h-7z" fill="#75e4bd"/>
+  <g font-family="Consolas, monospace">
+    <text x="90" y="44" fill="#a6b4ce" font-size="13" letter-spacing="2">PROFILE / THTSLEEPYGUY</text>
+    <text x="47" y="135" fill="#f5f7ff" font-weight="bold" font-size="58" letter-spacing="-3">WAJDAN ALI</text>
+    <text x="50" y="173" fill="#75e4bd" font-size="17" letter-spacing="3">CREATIVE DEVELOPER</text>
+    <text x="50" y="205" fill="#a6b4ce" font-size="13">ISLAMABAD, PK  /  WEB + MOBILE</text>
+  </g>
+  <g shape-rendering="crispEdges">
+    <path d="M643 91h12V79h132v12h12v112h-12v12H655v-12h-12z" fill="#263555"/>
+    <rect x="655" y="91" width="132" height="112" fill="#172239"/>
+    <path d="M666 115h8v38h8v-15h8v15h8v-38h8v46h-16v-8h-8v8h-16zM722 123h8v-8h24v8h8v38h-8v-15h-24v15h-8zm8 0v15h24v-15z" fill="#f5f7ff"/>
+    <rect x="768" y="153" width="8" height="8" fill="#ff606f"/>
+    <path d="M676 183h38v3h-38zm44 0h30v3h-30z" fill="#75e4bd"/>
+  </g>
+</svg>
