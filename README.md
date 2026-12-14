@@ -13,7 +13,7 @@
 
 `01 / ABOUT`
 
-I’m **Wajdan Ali**, a creative developer from Islamabad. I build mobile apps and interactive websites. Right now I’m working on **MOTR**, a motorcycle group ride app for Pakistan, and testing how the live map behaves across phones.
+I’m **[Wajdan Ali](https://wajdan.is-a.dev/)**, a creative developer and website builder from Islamabad, Pakistan (at **Intelli-Rational Solutions**). I build mobile apps, developer tools, and interactive websites—visit my portfolio at **[wajdan.is-a.dev](https://wajdan.is-a.dev/)**. Right now I’m working on **MOTR**, a motorcycle group ride app for Pakistan, and **BugHunter-X**.
 
 `02 / SELECTED PROJECTS`
 
