@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="286" viewBox="0 0 860 286" role="img" aria-label="Pinned projects">
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1; }
+    .hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #e6edf3; }
+    .cmd { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; fill: #7d8590; }
+    .rname { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 13.5px; font-weight: 700; fill: #ff2a2a; }
+    .pub { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10px; fill: #7d8590; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #7d8590; }
+    .lang { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11px; fill: #e6edf3; }
+    .tag { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; fill: #7d8590; }
+    .card { opacity: 0; animation: cardIn 9s ease-in-out infinite; }
+    @keyframes cardIn {
+      0%, 5% { opacity: 0; }
+      18%, 84% { opacity: 1; }
+      94%, 100% { opacity: 0; }
+    }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="859" height="285" rx="10"/>
+  <rect x="24" y="21" width="9" height="9" rx="2" fill="#ff2a2a"/>
+  <text class="hdr" x="40" y="30">projects</text>
+  <text class="cmd" x="108" y="30">gh repo list --pinned</text>
+  
+  <g class="card" style="animation-delay:0.20s">
+    <rect x="24" y="52" width="398" height="104" rx="8" fill="#0b0f14" stroke="#21262d" stroke-width="1"/>
+    <text class="rname" x="40" y="77">wajdan-portfolio</text>
+    <rect x="181.2" y="65" width="44" height="16" rx="8" fill="none" stroke="#21262d"/>
+    <text class="pub" x="203.2" y="76" text-anchor="middle">Public</text>
+    <rect x="366" y="68" width="8" height="8" rx="1.5" fill="#ff2a2a"/><rect x="377" y="68" width="8" height="8" rx="1.5" fill="#c91b1b"/><rect x="388" y="68" width="8" height="8" rx="1.5" fill="#8f1016"/><rect x="399" y="68" width="8" height="8" rx="1.5" fill="#4a0c10"/>
+    <text class="desc" x="40" y="101">Editorial portfolio at wajdan.is-a.dev with &amp;</text>
+    <text class="desc" x="40" y="117">asymmetric project register restrained motion.</text>
+    <rect x="40" y="131" width="8" height="8" rx="2" fill="#ff2a2a"/>
+    <text class="lang" x="54" y="140">TypeScript</text>
+    <text class="tag" x="134" y="140">Next.js</text><text class="tag" x="190" y="140">Tailwind</text><text class="tag" x="246" y="140">GSAP</text>
+  </g>
+  <g class="card" style="animation-delay:0.38s">
+    <rect x="438" y="52" width="398" height="104" rx="8" fill="#0b0f14" stroke="#21262d" stroke-width="1"/>
+    <text class="rname" x="454" y="77">bughunterx</text>
+    <rect x="546" y="65" width="44" height="16" rx="8" fill="none" stroke="#21262d"/>
+    <text class="pub" x="568" y="76" text-anchor="middle">Public</text>
+    <rect x="780" y="68" width="8" height="8" rx="1.5" fill="#ff2a2a"/><rect x="791" y="68" width="8" height="8" rx="1.5" fill="#ff2a2a"/><rect x="802" y="68" width="8" height="8" rx="1.5" fill="#c91b1b"/><rect x="813" y="68" width="8" height="8" rx="1.5" fill="#8f1016"/>
+    <text class="desc" x="454" y="101">Automated security &amp; bug hunting toolkit for and</text>
+    <text class="desc" x="454" y="117">reconnaissance, scanning, workflow speed.</text>
+    <rect x="454" y="131" width="8" height="8" rx="2" fill="#ff2a2a"/>
+    <text class="lang" x="468" y="140">Python</text>
+    <text class="tag" x="548" y="140">Security</text><text class="tag" x="604" y="140">CLI</text><text class="tag" x="660" y="140">Automation</text>
+  </g>
+  <g class="card" style="animation-delay:0.56s">
+    <rect x="24" y="170" width="398" height="104" rx="8" fill="#0b0f14" stroke="#21262d" stroke-width="1"/>
+    <text class="rname" x="40" y="195">chaos-pilot</text>
+    <rect x="140.2" y="183" width="44" height="16" rx="8" fill="none" stroke="#21262d"/>
+    <text class="pub" x="162.2" y="194" text-anchor="middle">Public</text>
+    <rect x="366" y="186" width="8" height="8" rx="1.5" fill="#ff2a2a"/><rect x="377" y="186" width="8" height="8" rx="1.5" fill="#c91b1b"/><rect x="388" y="186" width="8" height="8" rx="1.5" fill="#c91b1b"/><rect x="399" y="186" width="8" height="8" rx="1.5" fill="#4a0c10"/>
+    <text class="desc" x="40" y="219">Resilience &amp; chaos engineering experiment runner</text>
+    <text class="desc" x="40" y="235">for testing systems under real failure modes.</text>
+    <rect x="40" y="249" width="8" height="8" rx="2" fill="#ff2a2a"/>
+    <text class="lang" x="54" y="258">TypeScript</text>
+    <text class="tag" x="134" y="258">Systems</text><text class="tag" x="190" y="258">Testing</text><text class="tag" x="246" y="258">DevOps</text>
+  </g>
+  <g class="card" style="animation-delay:0.74s">
+    <rect x="438" y="170" width="398" height="104" rx="8" fill="#0b0f14" stroke="#21262d" stroke-width="1"/>
+    <text class="rname" x="454" y="195">MOTR</text>
+    <rect x="496.8" y="183" width="44" height="16" rx="8" fill="none" stroke="#21262d"/>
+    <text class="pub" x="518.8" y="194" text-anchor="middle">Public</text>
+    <rect x="780" y="186" width="8" height="8" rx="1.5" fill="#ff2a2a"/><rect x="791" y="186" width="8" height="8" rx="1.5" fill="#ff2a2a"/><rect x="802" y="186" width="8" height="8" rx="1.5" fill="#c91b1b"/><rect x="813" y="186" width="8" height="8" rx="1.5" fill="#8f1016"/>
+    <text class="desc" x="454" y="219">Pakistan-first motorcycle social &amp; live-map for</text>
+    <text class="desc" x="454" y="235">product group ride coordination.</text>
+    <rect x="454" y="249" width="8" height="8" rx="2" fill="#ff2a2a"/>
+    <text class="lang" x="468" y="258">TypeScript</text>
+    <text class="tag" x="548" y="258">Mobile</text><text class="tag" x="604" y="258">Maps</text><text class="tag" x="660" y="258">Realtime</text>
+  </g>
+</svg>

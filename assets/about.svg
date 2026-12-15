@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="244" viewBox="0 0 860 244" role="img" aria-label="About git log graph">
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1; }
+    .hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #e6edf3; }
+    .cmd { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; fill: #7d8590; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; }
+    .time { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11.5px; fill: #7d8590; }
+    .rail { stroke: #8f1016; stroke-width: 2; stroke-dasharray: 220; stroke-dashoffset: 220; animation: drawRail 9s ease-in-out infinite; }
+    .row { opacity: 0; animation: rowReveal 9s ease-in-out infinite; }
+    @keyframes drawRail {
+      0%, 5% { stroke-dashoffset: 220; }
+      28%, 84% { stroke-dashoffset: 0; }
+      95%, 100% { stroke-dashoffset: 220; }
+    }
+    @keyframes rowReveal {
+      0%, 6% { opacity: 0; }
+      18%, 84% { opacity: 1; }
+      94%, 100% { opacity: 0; }
+    }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="859" height="243" rx="10"/>
+  <rect x="24" y="21" width="9" height="9" rx="2" fill="#ff2a2a"/>
+  <text class="hdr" x="40" y="30">about</text>
+  <text class="cmd" x="92" y="30">git log --graph</text>
+  <line class="rail" x1="38" y1="66" x2="38" y2="202"/>
+  
+  <g class="row" style="animation-delay:0.25s">
+    <rect x="33" y="61" width="10" height="10" rx="2" fill="#0d1117" stroke="#ff2a2a" stroke-width="2"/>
+    <text class="mono" x="58" y="70">
+      <tspan fill="#7d8590">7f4a21c</tspan><tspan fill="#ff2a2a" font-weight="600"> (HEAD -&gt; main)</tspan>
+      <tspan fill="#e6edf3">  shipping MOTR — Pakistan-first motorcycle social &amp; live-map app</tspan>
+    </text>
+    <text class="time" x="832" y="70" text-anchor="end">today</text>
+  </g>
+  <g class="row" style="animation-delay:0.47s">
+    <rect x="33" y="95" width="10" height="10" rx="2" fill="#ff2a2a"/>
+    <text class="mono" x="58" y="104">
+      <tspan fill="#7d8590">3e9c80b</tspan>
+      <tspan fill="#e6edf3">  building BugHunterX &amp; Chaos Pilot developer tooling</tspan>
+    </text>
+    <text class="time" x="832" y="104" text-anchor="end">this week</text>
+  </g>
+  <g class="row" style="animation-delay:0.69s">
+    <rect x="33" y="129" width="10" height="10" rx="2" fill="#ff2a2a"/>
+    <text class="mono" x="58" y="138">
+      <tspan fill="#7d8590">a12d54e</tspan>
+      <tspan fill="#e6edf3">  refining wajdan.is-a.dev editorial portfolio &amp; motion system</tspan>
+    </text>
+    <text class="time" x="832" y="138" text-anchor="end">recent</text>
+  </g>
+  <g class="row" style="animation-delay:0.91s">
+    <rect x="33" y="163" width="10" height="10" rx="2" fill="#ff2a2a"/>
+    <text class="mono" x="58" y="172">
+      <tspan fill="#7d8590">9c0e71a</tspan>
+      <tspan fill="#e6edf3">  building Offer Replay for Atlassian Codegeist 2026</tspan>
+    </text>
+    <text class="time" x="832" y="172" text-anchor="end">2026</text>
+  </g>
+  <g class="row" style="animation-delay:1.13s">
+    <rect x="33" y="197" width="10" height="10" rx="2" fill="#ff2a2a"/>
+    <text class="mono" x="58" y="206">
+      <tspan fill="#7d8590">4b8f10d</tspan>
+      <tspan fill="#e6edf3">  init: software developer, web designer &amp; product builder</tspan>
+    </text>
+    <text class="time" x="832" y="206" text-anchor="end">2024</text>
+  </g>
+</svg>

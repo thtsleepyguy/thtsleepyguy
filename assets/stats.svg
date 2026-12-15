@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-label="GitHub stats">
+  <style>
+    .bg { fill: #0d1117; stroke: #21262d; stroke-width: 1; }
+    .hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #e6edf3; }
+    .val { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; fill: #e6edf3; }
+    .lbl { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size: 11px; fill: #7d8590; }
+    .seg { opacity: 0; animation: segRise 8s ease-in-out infinite; }
+    @keyframes segRise {
+      0%, 5% { opacity: 0; }
+      18%, 84% { opacity: 1; }
+      94%, 100% { opacity: 0; }
+    }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="419" height="219" rx="10"/>
+  <rect x="24" y="21" width="9" height="9" rx="2" fill="#ff2a2a"/>
+  <text class="hdr" x="40" y="30">stats</text>
+  
+  <g>
+    <rect class="seg" x="42" y="170" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.15s"/>
+    <rect class="seg" x="42" y="160" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.20s"/>
+    <rect class="seg" x="42" y="150" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.25s"/>
+    <rect class="seg" x="42" y="140" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.30s"/>
+    <rect class="seg" x="42" y="130" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.35s"/>
+    <rect class="seg" x="42" y="120" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.40s"/>
+    <rect class="seg" x="42" y="110" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.45s"/>
+    <rect class="seg" x="42" y="100" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.50s"/>
+    <rect class="seg" x="42" y="90" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.55s"/>
+    <rect class="seg" x="42" y="80" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.60s"/>
+    <rect class="seg" x="42" y="70" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.65s"/>
+    <text class="val" x="65" y="62" text-anchor="middle">640</text>
+    <text class="lbl" x="65" y="198" text-anchor="middle">commits</text>
+  </g>
+  <g>
+    <rect class="seg" x="114" y="170" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.27s"/>
+    <rect class="seg" x="114" y="160" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.32s"/>
+    <rect class="seg" x="114" y="150" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.37s"/>
+    <rect class="seg" x="114" y="140" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.42s"/>
+    <rect class="seg" x="114" y="130" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.47s"/>
+    <rect class="seg" x="114" y="120" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.52s"/>
+    <text class="val" x="137" y="112" text-anchor="middle">38</text>
+    <text class="lbl" x="137" y="198" text-anchor="middle">PRs</text>
+  </g>
+  <g>
+    <rect class="seg" x="186" y="170" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.39s"/>
+    <rect class="seg" x="186" y="160" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.44s"/>
+    <rect class="seg" x="186" y="150" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.49s"/>
+    <rect class="seg" x="186" y="140" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.54s"/>
+    <rect class="seg" x="186" y="130" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.59s"/>
+    <text class="val" x="209" y="122" text-anchor="middle">19</text>
+    <text class="lbl" x="209" y="198" text-anchor="middle">issues</text>
+  </g>
+  <g>
+    <rect class="seg" x="258" y="170" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.51s"/>
+    <rect class="seg" x="258" y="160" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.56s"/>
+    <rect class="seg" x="258" y="150" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.61s"/>
+    <rect class="seg" x="258" y="140" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.66s"/>
+    <rect class="seg" x="258" y="130" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.71s"/>
+    <rect class="seg" x="258" y="120" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.76s"/>
+    <rect class="seg" x="258" y="110" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.81s"/>
+    <rect class="seg" x="258" y="100" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.86s"/>
+    <text class="val" x="281" y="92" text-anchor="middle">42</text>
+    <text class="lbl" x="281" y="198" text-anchor="middle">stars</text>
+  </g>
+  <g>
+    <rect class="seg" x="330" y="170" width="46" height="8" rx="2" fill="#8f1016" style="animation-delay:0.63s"/>
+    <rect class="seg" x="330" y="160" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.68s"/>
+    <rect class="seg" x="330" y="150" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.73s"/>
+    <rect class="seg" x="330" y="140" width="46" height="8" rx="2" fill="#c91b1b" style="animation-delay:0.78s"/>
+    <rect class="seg" x="330" y="130" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.83s"/>
+    <rect class="seg" x="330" y="120" width="46" height="8" rx="2" fill="#ff2a2a" style="animation-delay:0.88s"/>
+    <text class="val" x="353" y="112" text-anchor="middle">18</text>
+    <text class="lbl" x="353" y="198" text-anchor="middle">repos</text>
+  </g>
+</svg>

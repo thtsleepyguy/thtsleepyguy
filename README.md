@@ -1,36 +1,43 @@
-<p align="center">
-  <a href="https://wajdan.is-a.dev/">
-    <img src="./wajdan-pixel-banner.svg" alt="Wajdan Ali. Creative developer. Islamabad, Pakistan." width="880">
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://wajdan.is-a.dev/"><kbd>PORTFOLIO</kbd></a> ·
-  <a href="https://www.linkedin.com/in/wajdanali/"><kbd>LINKEDIN</kbd></a> ·
-  <a href="https://x.com/wajdandev"><kbd>X</kbd></a> ·
-  <a href="https://dev.to/thtsleepyguy"><kbd>DEV</kbd></a>
-</p>
+<img src="./assets/hero.svg" width="100%" alt="WAJDAN — Software developer & web designer" />
 
-`01 / ABOUT`
+<br />
 
-I’m **[Wajdan Ali](https://wajdan.is-a.dev/)**, a creative developer and website builder from Islamabad, Pakistan (at **Intelli-Rational Solutions**). I build mobile apps, developer tools, and interactive websites—visit my portfolio at **[wajdan.is-a.dev](https://wajdan.is-a.dev/)**. Right now I’m working on **MOTR**, a motorcycle group ride app for Pakistan, and **BugHunter-X**.
+<img src="./assets/about.svg" width="100%" alt="About — git log --graph" />
 
-`02 / SELECTED PROJECTS`
+<br />
 
-| Project | What I built | Open |
-| :--- | :--- | :--- |
-| 🏍️ **MOTR** | A group ride app with live rider locations. | [Project page](https://wajdan.is-a.dev/projects/motr) |
-| ☕ **Noir & Bean** | A specialty coffee website concept with editorial typography and product photography. | [Live site](https://thtsleepyguy.github.io/) |
-| ◈ **VANTA** | A product site with a rotatable device preview and a finish and storage configurator. | [Live site](https://vanta-github-io.vercel.app/) · [Code](https://github.com/thtsleepyguy/vanta.github.io) |
+<img src="./assets/stack.svg" width="100%" alt="Tech Stack" />
 
-`03 / TOOLKIT`
+<br />
 
-**Mobile** · React Native, Expo, Supabase  
-**Web** · Next.js, React, TypeScript  
-**Motion & 3D** · GSAP, Motion, Three.js
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/stats.svg" width="100%" alt="GitHub Stats" />
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/languages.svg" width="100%" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
 
-`04 / ON MY DESK`
+<br />
 
-Making MOTR’s live map easier to read on the move. I also write about what I learn while building on [DEV](https://dev.to/thtsleepyguy).
+<img src="./assets/streak.svg" width="100%" alt="Contribution Streak" />
 
-<p align="center"><a href="https://www.linkedin.com/in/wajdanali/">Open to freelance and remote web or mobile work ↗</a></p>
+<br />
+
+<img src="./assets/projects.svg" width="100%" alt="Pinned Projects" />
+
+<br />
+
+<sub>
+  <a href="https://wajdan.is-a.dev/">wajdan.is-a.dev</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/wajdanali/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://x.com/wajdandev">@wajdandev</a> &nbsp;·&nbsp;
+  <a href="mailto:wajdanali090@gmail.com">wajdanali090@gmail.com</a>
+</sub>
+
+</div>
